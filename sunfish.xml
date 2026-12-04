@@ -14,8 +14,8 @@
     <project path="kernel/google/msm-4.14" name="android_kernel_google_msm-4.14" remote="Nahida-Prjkt" revision="lineage-24.0" />
 
     <!-- Dolby -->
-    <project path="vendor/lunaris/dolby" name="vendor_lunaris_dolby" remote="Nahida-Prjkt" revision="main" />
-
+    <project path="hardware/dolby" name="android_hardware_dolby" remote="Nahida-Prjkt" revision="lineage-24.0" />
+    
     <!-- Key -->
     <project path="vendor/lineage-priv/keys" name="android_vendor_lineage-priv_keys" remote="Tsaritsa-Prjkt" revision="lineage-24.0" />
 </manifest>
